@@ -70,4 +70,4 @@ Total Potential Savings: $350K+ annually 🚀
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=11,16,24&height=180&section=footer&text=⭐%20Star%20•%20🔱%20Fork%20•%20👁️%20Watch&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=60&desc=Support%20means%20the%20world%20to%20me!&descSize=14&descAlignY=85"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=11,16,24&height=100&section=footer&text=⭐%20Star%20•%20🔱%20Fork%20•%20👁️%20Watch&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=60&desc=Support%20means%20the%20world%20to%20me!&descSize=14&descAlignY=85"/>
