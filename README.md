@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=11,16,24&height=150&section=header&text=HR%20Analytics%20Dashboard&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Predict%20Attrition%20•%20Retain%20Talent&descSize=22&descAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=11,16,24&height=150&section=header&text=Inventory%20Analytics%20Dashboard&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Predict%20Attrition%20•%20Retain%20Talent&descSize=22&descAlignY=65"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=ff00bf&center=true&vCenter=true&width=700&lines=📦+ABC+Classification+Analysis;⚠️+Prevent+Stockouts;💸+Reduce+Carrying+Costs;📊+Optimize+Reorder+Points"/>
